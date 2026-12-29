@@ -1,0 +1,445 @@
+.asariplug_sengine {
+    visibility: hidden;
+    height: 0;
+    overflow: hidden;
+}
+.asariplug_sengine.visible {
+    visibility: visible;
+    height: auto;
+    overflow: visible;
+}
+.asariplug_sengine div {
+    box-sizing: border-box;
+}
+
+.asariplug_sengine input[type="text"], .asariplug_sengine select {
+    margin: unset;
+    width: 100%;
+    height: 40px;
+    box-sizing: border-box;
+}
+
+.asariplug_sengine input[type="submit"], .asariplug_sengine [name="advancedButton"] {
+    height: 40px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.asariplug_sengine .asariplug_common_box {
+    position: relative;
+    min-height: 50px;
+}
+
+/*.asariplug_sengine_minmax {
+}*/
+
+.asariplug_sengine_minmax input[type="text"] {
+    width: 49%;
+    box-sizing: border-box;
+}
+
+/* rowElast*/
+
+.asariplug_sengine_rowElast_colToLeft {
+    float: left;
+}
+
+
+/* netgmx_autocompleter */
+
+.asariplug_sengine_locaAuto {
+    position: relative;
+}
+
+/*.asariplug_sengine_locaAuto input[type="text"] {
+}*/
+
+.asariplug_sengine_locaAuto_proposed {
+    position: absolute;
+    display: none;
+    top: 30px;
+    left: -1px;
+    width: auto !important;
+    max-height: 200px;
+    -moz-box-shadow: 2px 2px 5px #888;
+    -webkit-box-shadow: 2px 2px 5px #888;
+    box-shadow: 2px 2px 5px #888;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-top: unset;
+    white-space: nowrap;
+    overflow-y: scroll;
+    z-index: 1000;
+}
+
+.asariplug_sengine_locaAuto_proposed div {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.asariplug_sengine_locaAuto_proposed div:hover {
+    background-color: #eeeeee;
+}
+
+.asariplug_sengine_locaAuto_selected {
+    position: relative;
+    padding: 0 0 0 10px;
+}
+
+.asariplug_sengine_locaAuto_selected a {
+    padding-right: 10px;
+}
+
+
+/* netgmx_checkselect */
+
+div.asariplug_sengine_checkselect {
+    position: relative;
+    height: 40px;
+    color: #666666;
+    background-color: #ffffff;
+}
+
+div.asariplug_sengine_checkselect_boxes {
+    position: absolute;
+    display: none;
+    top: 40px;
+    left: 0;
+    background-color: #ffffff;
+    -moz-box-shadow: 2px 2px 5px #888;
+    -webkit-box-shadow: 2px 2px 5px #888;
+    box-shadow: 2px 2px 5px #888;
+    z-index: 200;
+}
+
+div.asariplug_sengine_checkselect_boxes label {
+    position: relative;
+    display: block;
+    margin: unset;
+    padding: 3px 12px 2px;
+    white-space: nowrap;
+}
+
+div.asariplug_sengine_checkselect_boxes label:not(:first-of-type) {
+    margin-top: 4px;
+}
+
+/*div.asariplug_sengine_checkselect_boxes label:not(:last-of-type) {
+    margin-bottom: 4px;
+}*/
+
+/*div.asariplug_sengine_checkselect_boxes label:hover {
+    background-color: #eeeeee;
+}*/
+
+div.asariplug_sengine_checkselect:hover .asariplug_sengine_checkselect_boxes {
+    display: block;
+    padding: 8px 0;
+    border: 1px solid #cccccc;
+    border-top: unset;
+}
+
+div.asariplug_sengine_checkselect_label {
+    position: relative;
+    padding: 0 0 0 10px;
+    height: 40px;
+    line-height: 40px;
+    border: 1px solid #cccccc;
+    overflow: hidden;
+    z-index: 1;
+}
+
+div.asariplug_sengine_checkselect_label span {
+    display: block;
+    height: 40px;
+    overflow: hidden;
+}
+
+div.asariplug_sengine_checkselect:hover .asariplug_sengine_checkselect_label {
+    display: block;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    -moz-box-shadow: 2px 2px 5px #888;
+    -webkit-box-shadow: 2px 2px 5px #888;
+    box-shadow: 2px 2px 5px #888;
+}
+
+/* ukrywanie działów */
+
+.asariplug_sengine_hideSection_hide {
+    display: none !important;
+}
+
+/* zaawansowana */
+
+/*
+.asariplug_sengine_hideAdvanced div.asariplug_sengine_advancedblock {
+    display: none;
+}
+*/
+
+.asariplug_sengine_hideSectionAdvanced_hide {
+    display: none;
+}
+
+
+.asariplug_sengine_hideSectionAdvanced_show {
+    display: block;
+}
+
+.asariplug_sengine_hideSectionAdvanced_sc3 {
+    animation-name: asariplug_sengine_hideSectionAdvanced_sc3_kf;
+    animation-duration: 1s;
+    animation-iteration-count:1;
+}
+
+@keyframes asariplug_sengine_hideSectionAdvanced_sc3_kf {
+    0%   {opacity: 0.0; display:block;}
+    100% {opacity: 1.0; display:block;}
+}
+
+div.asariplug_sengine_hideSectionAdvanced_hc3 {
+    animation-name: asariplug_sengine_hideSectionAdvanced_hc3_kf;
+    animation-duration: 1s;
+    animation-iteration-count:1;
+}
+
+@keyframes asariplug_sengine_hideSectionAdvanced_hc3_kf {
+    0%   {opacity: 1.0; display:block !important;}
+    99%  {opacity: 0.0; display:block !important;}
+    100% {opacity: 0.0; display:none !important;}
+}
+
+
+/* slider range */
+
+.asariplug_sengine_dictionarySliderRange_container {
+    position: relative;
+    padding: 0 10px;
+    height: 40px;
+    color: #666666;
+    background-color: #ffffff;
+}
+
+div.asariplug_sengine span.ui-slider-handle {
+    margin-left: -8px;
+    height: 12px;
+    width: 14px;
+    top: 10px;
+    border: unset;
+    border-radius: 0 !important;
+    -moz-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+    -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+    background: url("data:,") no-repeat 50% 50% #f7941d;
+}
+
+div.asariplug_sengine span.ui-slider-handle:before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: 0;
+    width: unset;
+    height: unset;
+    border-style: solid;
+    border-width: 0 7px 8px 7px;
+    border-color: transparent transparent #f7941d transparent;
+}
+
+div.asariplug_sengine div.ui-slider {
+    /*margin: 0 8px;*/
+    background-color:#999999;
+    /*border: unset;*/
+    box-sizing: border-box;
+}
+
+div.asariplug_sengine div.ui-slider-range {
+    border: unset;
+}
+
+div.asariplug_sengine div.ui-slider, div.asariplug_sengine div.ui-slider div, div.asariplug_sengine div.ui-slider span {
+    border-radius: 0 !important;
+}
+
+div.asariplug_sengine div.ui-corners-all, div.asariplug_sengine span.ui-corners-all {
+    border-radius: 0 !important;
+}
+
+.asariplug_sengine_mapsearch {
+    position: relative;
+}
+
+.asariplug_sengine_mapsearch_gmap {
+    min-height: 650px;
+    border: 1px solid #cccccc;
+}
+
+.asariplug_sengine_mapsearch_info {
+    position: absolute;
+    top: unset;
+    left: unset;
+    padding: unset;
+    width: 100%;
+    /*height: 40px;*/
+    font-weight: bold;
+    line-height: 20px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    box-sizing: border-box;
+}
+
+.asariplug_sengine_mapsearch_info a {
+    font-size: 16px;
+}
+
+.f_location_locality_mapTrigger {
+    position: absolute;
+    display: none;
+    top: 5px;
+    right: 5px;
+    width: 50px;
+    height: calc(100% - 10px);
+    line-height: 40px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #1396e2;
+    border-left: 1px solid #cccccc;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+.f_location_locality_mapSelected {
+    position: absolute;
+    display: none;
+    top: 5px;
+    left: 5px;
+    padding: 5px 0 5px 10px;
+    height: calc(100% - 10px);
+    width: calc(100% - 10px);
+    line-height: 30px;
+    color: #ffffff;
+    background-color: #1396e2;
+    box-sizing: border-box;
+}
+
+.f_location_locality_mapSelected a {
+    color: unset;
+}
+
+.asariplug_sengine_mapsearch_mapCancel {
+    display: none;
+    line-height: 40px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #1396e2;
+    cursor: pointer;
+}
+
+.asariplug_sengine_mapsearch_mapSelect {
+    display: none;
+    line-height: 40px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #1396e2;
+    cursor: pointer;
+}
+
+.asariplugin_sengine_delete_btn {
+    cursor: pointer;
+    position: absolute;
+    display: block;
+    width: 20px;
+    height: 20px;
+    top: 50%;
+    right: 25px;
+    transform: translateY(-50%);
+    z-index: 99;
+}
+
+.asariplugin_sengine_delete_btn:after {
+    font-family: 'fontawesome';
+    font-weight: normal;
+    font-variant: normal;
+    line-height: 20px;
+    text-transform: none;
+    /*content: "\f2d3";
+    font-size: 18px;*/
+    content: "\2716";
+    font-size: 12px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.asariplug_sengine .dropdown-menu.selectpicker .js-hidden {
+    display: none;
+}
+
+.asariplug_sengine .bootstrap-select.btn-group .btn .filter-option {
+    text-overflow: ellipsis;
+}
+
+.asariplug_sengine .select2-container--default .select2-selection--multiple {
+    border:none;
+    border-radius: 3px;
+    box-shadow: 0 0 1px #00000012, 1px 1px 1px #0000001C, 2px 2px 8px #0000000D;
+    padding: 7px 11px;
+}
+.asariplug_sengine .select2-container .select2-search--inline .select2-search__field {
+    margin: 0;
+    height: 26px;
+    line-height: 26px;
+}
+.asariplug_sengine .select2-container--default.select2-container--focus .select2-selection--multiple {
+    border:none;
+}
+.asariplug_sengine .select2-container--default .select2-selection--multiple .select2-selection__choice {
+    background-color: var(--color-widgets-bg-1, #e4e4e4);
+    border: 1px solid var(--color-black-12, #aaa);
+    margin-top: 0;
+    margin-left: 0;
+    margin-right: 4px;
+    color: var(--color-text, #000);
+    font-weight: 400;
+}
+.asariplug_sengine .select2-container--default .select2-selection--multiple .select2-selection__choice:last-child {
+    margin-right: 0;
+}
+.asariplug_sengine .select2-selection.select2-selection--multiple {
+    text-align: left;
+}
+.asariplug_sengine .select2-selection.select2-selection--multiple .selection {
+    padding: 0;
+}
+.asariplug_sengine .select2-container .select2-search--inline .select2-search__field {
+    font-family: inherit;
+}
+.asariplug_sengine .select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
+    background-color: var(--color-black-14, #ccc);
+    color: var(--color-text, #000);
+}
+.asariplug_sengine .select2-search.select2-search--inline {
+    padding-left: 4px;
+}
+.asariplug_sengine .select2-container:not(.select2-container--focus) .select2-selection.select2-selection--multiple {
+    display: flex;
+    overflow: hidden;
+    position: relative;
+}
+.asariplug_sengine .select2-container:not(.select2-container--focus) .select2-selection__rendered {
+    display: flex;
+    max-width: 100%;
+}
+.asariplug_sengine .select2-container--default.select2-container--focus .select2-selection--multiple .select2-selection__choice {
+    /*margin-bottom: 4px;*/
+}
+#slider + .widgets .asariplug_sengine .select2-container--default :is(.select2-selection--multiple) {
+    border: 1px solid var(--color-black-12, #ccc);
+    box-shadow: none;
+}
+#slider + .widgets .asariplug_sengine .select2-container .select2-search--inline .select2-search__field {
+    height: 24px;
+    line-height: 24px;
+}

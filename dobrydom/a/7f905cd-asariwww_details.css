@@ -1,0 +1,190 @@
+.asariwww_offer_left
+{
+	width: 48%;
+	float: left;
+}
+
+.asariwww_offer_right
+{
+	width: 48%;
+	float: right;
+}
+
+.asariwww_offer_desc
+{
+	clear: both;
+	padding: 20px 0 20px 0;
+}
+
+.asariwww_offer_desc_links
+{
+	clear: both;
+	padding: 10px 0 0 0;
+}
+
+/* -------------------------- */
+/* Videos, Virtual Tours 360° */
+
+.asariwww_offer_desc_videos,
+.asariwww_offer_desc_virtualtours {
+	clear: both;
+	margin: 20px 0 0;
+	padding: 0;
+}
+
+.asariwww_offer_desc_video_wrap,
+.asariwww_virtualtour_wrap {
+	position: relative;
+	padding-bottom: 56.25%;
+	/* padding-top: 25px; */
+	width: 100%;
+	height: 0;
+	overflow: hidden;
+}
+
+.asariwww_offer_desc_video_wrap:not(:last-child),
+.asariwww_virtualtour_wrap:not(:last-child) {
+	margin-bottom: 15px;
+}
+
+.asariwww_offer_desc_video_wrap iframe,
+.asariwww_virtualtour_wrap iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+
+/* -------------------------- */
+
+.asariwww_offer_desc_footer
+{
+	clear: both;
+	font-style: italic;
+	padding: 10px 0 0 0;
+}
+
+div.asariwww_offer_mapfix img
+{
+	max-width: none !important;
+	width: auto !important;
+}
+
+div.asariwww_offer_mapfix label
+{
+	width: auto;
+	display: inline;
+}
+
+/* ZdjÄcia w ofercie*/
+
+.offer_fotos {
+	padding: 0 4px 0 4px;
+}
+
+.offer_fotos img {
+	border: 0 solid #dedede;
+	padding: 0;
+}
+
+.offer_fotos img a .colorbox .cboxElement {width: 100%; /* MT */}
+
+.offer_fotos_car_out {
+	padding: 0 15px 0 15px;
+	position: relative;
+	height: 100px;
+	overflow: hidden;
+}
+
+.offer_fotos_car_l {
+	position: absolute;
+	top: 0;
+	left: 0;
+	background-image: url("data:,");
+	height: 100px;
+	width: 15px;
+	background-position: 0 30px;
+	background-repeat: no-repeat;
+	cursor: pointer;
+}
+
+.offer_fotos_car_r {
+	position: absolute;
+	top: 0;
+	right: 0;
+	background-image: url("data:,");
+	height: 100px;
+	width: 15px;
+	background-position: 0 30px;
+	background-repeat: no-repeat;
+	cursor: pointer;
+}
+
+div.offer_fotos_car {
+	height: 85px !important;
+	overflow: hidden;
+}
+
+div.offer_fotos_car a {
+	display: block;
+	float: left;
+	margin: 10px 0 10px 5px !important;
+	padding: 0 !important;
+}
+
+div.offer_fotos_car a img{
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+div.offer_fotos_car a:first-child {
+	display: block;
+	float: left;
+	margin: 10px 0 10px 5px !important;
+}
+
+#offer_fotos_big {
+	height: 300px;
+}
+
+.offer_agent_data
+{
+
+}
+
+div.offer_agent_data img
+{
+	max-width: 154px !important;
+}
+
+/* -- */
+
+table.offer_parmtable
+{
+	width: 100%;
+
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+table.offer_parmtable tr:nth-of-type(even) {
+	background-color: #f0f0f0;
+}
+
+table.offer_parmtable td
+{
+	padding: 0 10px 0 10px;
+}
+
+.asariwww_offer_right table.offer_parmtable tr td:first-child,
+.asariwww_offer_attr table.offer_parmtable tr td:first-child {
+	width: 160px;
+}
+
+.offer-map {
+	height:300px;
+	padding:5px;
+	border:1px solid #cccccc;
+}

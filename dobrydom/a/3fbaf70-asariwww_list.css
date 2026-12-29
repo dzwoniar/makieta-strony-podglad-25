@@ -1,0 +1,28 @@
+.asariwww_offers_block {
+    width: 30%;
+    height: 316px;
+    margin: 0 1% 20px 1%;
+    float: left;
+    border-bottom: 1px solid #cccccc;
+}
+
+[class*="offers_block_bask_"] {
+    font-weight: bold;
+    cursor: pointer
+}
+.asariwww_offers_list .cl {
+    margin-bottom:20px;
+}
+.asariwww_offers_row_border {
+    border-bottom:1px solid #cccccc;
+    margin-bottom:20px;
+}
+
+div.asariwww_offers_row img {
+    max-width: 234px !important;
+}
+
+.asariwww_offers_list__order-select {
+    float:right;
+    width:100px;
+}

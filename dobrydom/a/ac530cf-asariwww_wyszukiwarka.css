@@ -1,0 +1,78 @@
+/*.asariwww_wyszukiwarka {
+}*/
+
+.asariwww_wyszukiwarka_prosta {
+	clear: both;
+	margin-bottom: 20px;
+	font-size: 14px;
+	line-height: 28px;
+}
+
+.asariwww_wyszukiwarka_prosta .netgmx_checktree,
+.asariwww_wyszukiwarka_prosta input[type="text"],
+.asariwww_wyszukiwarka_zaawansowana input[type="text"],
+.asariwww_wyszukiwarka_zaawansowana .netgmx_checkselect,
+.asariwww_wyszukiwarka_zaawansowana .netgmx_checktree {
+	font-size: 11px;
+}
+
+.asariwww_wyszukiwarka_prosta input[type="text"] {
+	position: relative;
+	padding: 0 0 0 2px;
+	height: 28px;
+	line-height: 28px;
+	border: 1px solid #cccccc;
+	overflow: hidden;
+	z-index: 100;
+}
+
+.asariwww_wyszukiwarka_prosta .asariwww_wyszukiwarka_col_2 input[name="f_location_locality[]"] {
+	padding-left: 6px;
+	padding-right: 6px;
+}
+
+.asariwww_wyszukiwarka_prosta .asariwww_wyszukiwarka_col_3 > div > div {
+	float: left;
+	width: 25%;
+}
+
+.asariwww_wyszukiwarka_prosta .asariwww_wyszukiwarka_col_3 input[name*="f_price_amount"] {
+	width:80%;
+}
+
+input[type="submit"].asariwww_wyszukiwarka_submit {
+	float: right;
+	position: relative;
+	padding: 0 10px;
+	height: 30px;
+	line-height: 30px;
+	text-align: center;
+	border: 1px solid #cccccc;
+	cursor: pointer;
+}
+
+.asariwww_wyszukiwarka .asariwww_wyszukiwarka_col>.row-fluid {
+	margin-bottom: 5px;
+}
+
+.asariwww_wyszukiwarka_zaawansowana {
+	clear: both;
+	display: none;
+	margin-bottom: 20px;
+	font-size: 14px;
+}
+
+.asariwww_wyszukiwarka_zaawansowana input[type="text"] {
+	position: relative;
+	margin: unset;
+	padding: 0 0 0 2px;
+	height: 28px;
+	line-height: 28px;
+	border: 1px solid #cccccc;
+	overflow: hidden;
+	z-index: 100;
+}
+
+.asariwww_wyszukiwarka_zaawansowana .netgmx_autocompleter input[type="text"] {
+	border: 0 solid #cccccc;
+}
